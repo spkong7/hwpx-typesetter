@@ -1,0 +1,16 @@
+# ── 조판만 하려면 아무것도 필요 없습니다 (표준 라이브러리로 돕니다)
+#    python -m core.unified_hwpx_builder -t 양식.hwpx -d 원고.txt -o 결과.hwpx
+
+# ── 재서 확인하려면 (dev_scripts/measure_from_pdf.py 등)
+PyMuPDF>=1.23.0
+
+# ── 원본 문서에서 글을 뽑으려면 (core/document_extractor.py)
+python-docx>=1.0.0
+python-pptx>=1.0.0
+olefile>=0.46
+
+# ── 그림 손질 (dev_scripts/그림_여백잘라.py)
+Pillow>=10.0.0
+
+# ── 아래한글로 PDF 뽑기 — Windows + 한컴오피스가 있을 때만
+#    pywin32>=306

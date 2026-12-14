@@ -1,0 +1,300 @@
+[
+  {
+    "id": "title",
+    "level": "title",
+    "pt": 20,
+    "avail": 48077,
+    "applied": -6,
+    "line1": "AI 에이전트를 활용한 서식 맞춤형 공공 한글문서 자동",
+    "pushed": "작성"
+  },
+  {
+    "id": "cap-구조",
+    "level": "level3",
+    "pt": 13,
+    "avail": 44870,
+    "applied": -8,
+    "line1": "원문에서 완성 문서까지의 흐름과, 그 아래에서 규칙과 기억이 판단을 받쳐 주는",
+    "pushed": "구조",
+    "avail_fixed": true,
+    "note": "본문 폭 실측(54602)에 맞춰 743 보정"
+  },
+  {
+    "id": "ㅇ-제거",
+    "level": "level1",
+    "pt": 15,
+    "avail": 46083,
+    "applied": 0,
+    "line1": "AI 에이전트가 매번 따르는 규칙을 파일로 축적해 프롬프트 의존도를",
+    "pushed": "제거",
+    "avail_fixed": true,
+    "note": "본문 폭 실측(54602)에 맞춰 743 보정"
+  },
+  {
+    "id": "- 성격",
+    "level": "level2",
+    "pt": 15,
+    "avail": 45670,
+    "applied": -3,
+    "line1": "조판 오류는 겉으로 드러나지 않아 확인에 더 많은 주의를 요구하는",
+    "pushed": "성격",
+    "avail_fixed": true,
+    "note": "본문 폭 실측(54602)에 맞춰 743 보정"
+  },
+  {
+    "id": "- 산출",
+    "level": "level2",
+    "pt": 15,
+    "avail": 45670,
+    "applied": -3,
+    "line1": "작성자별 편차가 사라지고 같은 원고는 언제 만들어도 같은 결과를",
+    "pushed": "산출",
+    "avail_fixed": true,
+    "note": "본문 폭 실측(54602)에 맞춰 743 보정"
+  },
+  {
+    "id": "- 있음",
+    "level": "level2",
+    "pt": 15,
+    "avail": 45670,
+    "applied": -10,
+    "line1": "조판 규칙과 검증 항목을 문서로 공개해 다른 기관이 검토하고 채택할 수",
+    "pushed": "있음",
+    "avail_fixed": true,
+    "note": "본문 폭 실측(54602)에 맞춰 743 보정"
+  },
+  {
+    "id": "- 용이",
+    "level": "level2",
+    "pt": 15,
+    "avail": 45670,
+    "applied": -2,
+    "line1": "항목 계층과 서식이 규칙대로 유지되어 문서에서 구조를 추출하기",
+    "pushed": "용이",
+    "avail_fixed": true,
+    "note": "본문 폭 실측(54602)에 맞춰 743 보정"
+  },
+  {
+    "id": "- 가능2",
+    "level": "level2",
+    "pt": 15,
+    "avail": 45670,
+    "applied": -10,
+    "line1": "작성자별 편차가 없어 대량 축적 시 전처리 부담이 줄고 학습 자료로 활용",
+    "pushed": "가능",
+    "avail_fixed": true,
+    "note": "본문 폭 실측(54602)에 맞춰 743 보정"
+  },
+  {
+    "id": "- 지원",
+    "level": "level2",
+    "pt": 15,
+    "avail": 45670,
+    "applied": -9,
+    "line1": "글머리 기호를 글자로 적는 양식과 서식 기능으로 지정하는 양식을 모두",
+    "pushed": "지원",
+    "avail_fixed": true,
+    "note": "본문 폭 실측(54602)에 맞춰 743 보정"
+  },
+  {
+    "id": "ㅇ-가능",
+    "level": "level1",
+    "pt": 15,
+    "avail": 46083,
+    "applied": -4,
+    "line1": "같은 항목 체계를 쓰는 보고서와 계획서, 동향자료 등으로 대상 확대",
+    "pushed": "가능",
+    "avail_fixed": true,
+    "note": "본문 폭 실측(54602)에 맞춰 743 보정"
+  },
+  {
+    "id": "2-구조",
+    "level": "level3",
+    "pt": 13,
+    "avail": 44870,
+    "applied": -10,
+    "line1": "원문에서 완성 문서까지의 흐름과, 그 아래에서 규칙과 기억이 판단을 받쳐 주는",
+    "pushed": "구조",
+    "avail_fixed": true,
+    "note": "본문 폭 실측(54602)에 맞춰 743 보정"
+  },
+  {
+    "id": "2-등록",
+    "level": "level1",
+    "pt": 15,
+    "avail": 46083,
+    "applied": -2,
+    "line1": "접수와 자동 검증, 담당자 확인, 승인의 네 단계 관문으로 양식을",
+    "pushed": "등록",
+    "avail_fixed": true,
+    "note": "본문 폭 실측(54602)에 맞춰 743 보정"
+  },
+  {
+    "id": "2-제거",
+    "level": "level1",
+    "pt": 15,
+    "avail": 46083,
+    "applied": -8,
+    "line1": "AI 에이전트가 매번 따르는 규칙을 파일로 축적해 프롬프트 의존도를",
+    "pushed": "제거",
+    "avail_fixed": true,
+    "note": "본문 폭 실측(54602)에 맞춰 743 보정"
+  },
+  {
+    "id": "2-됨",
+    "level": "level1",
+    "pt": 15,
+    "avail": 46083,
+    "applied": -2,
+    "line1": "조판 부담이 사라져 담당자가 내용의 분석과 판단에 집중할 수 있게",
+    "pushed": "됨",
+    "avail_fixed": true,
+    "note": "본문 폭 실측(54602)에 맞춰 743 보정"
+  },
+  {
+    "id": "2-성격",
+    "level": "level2",
+    "pt": 15,
+    "avail": 45670,
+    "applied": -6,
+    "line1": "조판 오류는 겉으로 드러나지 않아 확인에 더 많은 주의를 요구하는",
+    "pushed": "성격",
+    "avail_fixed": true,
+    "note": "본문 폭 실측(54602)에 맞춰 743 보정"
+  },
+  {
+    "id": "2-확인",
+    "level": "level3",
+    "pt": 13,
+    "avail": 44870,
+    "applied": -5,
+    "line1": "내용 작성 시간은 제외하고 조판 공정만 측정한 값이며, 실제 문서 생성으로",
+    "pushed": "확인",
+    "avail_fixed": true,
+    "note": "본문 폭 실측(54602)에 맞춰 743 보정"
+  },
+  {
+    "id": "2-산출",
+    "level": "level2",
+    "pt": 15,
+    "avail": 45670,
+    "applied": -6,
+    "line1": "작성자별 편차가 사라지고 같은 원고는 언제 만들어도 같은 결과를",
+    "pushed": "산출",
+    "avail_fixed": true,
+    "note": "본문 폭 실측(54602)에 맞춰 743 보정"
+  },
+  {
+    "id": "2-제목",
+    "level": "title",
+    "pt": 20,
+    "avail": 48077,
+    "applied": -9,
+    "line1": "AI 에이전트를 활용한 서식 맞춤형 공공 한글문서 자동",
+    "pushed": "작성"
+  },
+  {
+    "id": "ICT-증언",
+    "pt": 15,
+    "applied": -5,
+    "avail": 46083,
+    "line1": "젠슨 황 CEO가 12.1. 미 의회에서 11시간 증언, 의원들은 \"고의적",
+    "pushed": "외면\"이라고"
+  },
+  {
+    "id": "ICT-소환",
+    "pt": 15,
+    "applied": -5,
+    "avail": 46083,
+    "line1": "미 법무부는 중국 측 연계 의혹이 제기된 업체(Megaspeed) 관련으로",
+    "pushed": "엔비디아에"
+  },
+  {
+    "id": "ICT-공개",
+    "pt": 15,
+    "applied": -5,
+    "avail": 46083,
+    "line1": "자체 칩 Trainium3에 SRAM 칩을 결합해 추론 속도를 높인 Trainium3SR",
+    "pushed": "공개"
+  },
+  {
+    "id": "ICT-전망",
+    "pt": 15,
+    "applied": -5,
+    "avail": 46083,
+    "line1": "WSTS는 2027년 세계 반도체 매출을 약 2.6조 달러(전년 대비 +44.1%)로",
+    "pushed": "전망"
+  },
+  {
+    "id": "ICT-빠듯",
+    "pt": 15,
+    "applied": -5,
+    "avail": 46083,
+    "line1": "인피니언 CEO는 AI 데이터센터용 전력반도체 공급이 2027년까지",
+    "pushed": "빠듯할"
+  },
+  {
+    "id": "ICT-광엔진",
+    "pt": 15,
+    "applied": -5,
+    "avail": 46083,
+    "line1": "Ayar Labs·MediaTek이 TSMC COUPE 플랫폼으로 AI 칩용 광엔진",
+    "pushed": "3종을"
+  },
+  {
+    "id": "ICT-스위치",
+    "pt": 15,
+    "applied": -5,
+    "avail": 45670,
+    "line1": "파장당 최대 200Gbps 전송을 목표로 AI 프로세서·데이터센터",
+    "pushed": "스위치에"
+  },
+  {
+    "id": "ICT-광칩",
+    "pt": 15,
+    "applied": -5,
+    "avail": 46083,
+    "line1": "중국은 미국의 추가 제재 우려에도 레이저 칩·소재·신규 공장 등",
+    "pushed": "광칩에"
+  },
+  {
+    "id": "ICT-보도",
+    "pt": 15,
+    "applied": -5,
+    "avail": 46083,
+    "line1": "중국 기업들이 엔비디아 구매 예산을 자국산 칩으로 돌리고 있다는",
+    "pushed": "보도(Reuters)"
+  },
+  {
+    "id": "ICT-침해",
+    "pt": 15,
+    "applied": -5,
+    "avail": 46083,
+    "line1": "캐나다 정부는 AI를 활용한 공격자에 의해 정부 네트워크가",
+    "pushed": "침해되었다고"
+  },
+  {
+    "id": "ICT-분석",
+    "pt": 15,
+    "applied": -5,
+    "avail": 46083,
+    "line1": "MS Outlook 장애로 약 5억 달러 규모의 매출 손실이 발생할 수 있다는",
+    "pushed": "분석"
+  },
+  {
+    "id": "ICT-도입",
+    "pt": 15,
+    "applied": -5,
+    "avail": 46083,
+    "line1": "MS는 Windows 11에 보안 기본설정 기능(Windows Baseline",
+    "pushed": "Protection)을"
+  },
+  {
+    "id": "ICT-진입",
+    "pt": 15,
+    "applied": -5,
+    "avail": 46083,
+    "line1": "전력반도체·광반도체 등 AI 인프라 병목 품목에서 국내 기업의 진입",
+    "pushed": "기회"
+  }
+]

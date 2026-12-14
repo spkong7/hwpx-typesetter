@@ -1,0 +1,10 @@
+{
+ "_설명": "양식마다 재야만 아는 치수. 쓰시는 양식을 한 번 렌더해 재서 여기에 적으십시오. column_right = 본문 오른쪽 끝(HWPUNIT), subtitle_indent_em = '- 부제' 내어쓰기(글자 크기 배수).",
+ "_보기": {
+  "어느양식.hwpx": {
+   "column_right": 54602,
+   "subtitle_indent_em": 1.365,
+   "출처": "렌더 PDF 실측 (105줄)"
+  }
+ }
+}

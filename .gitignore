@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 만들어진 문서 — 저장소에 담지 않습니다
+output_docs/
+
+# 원본 자료
+uploads/
+*.hwp
+
+# 양식 접수 대기함
+요청템플릿/
+
+# 장기기억 데이터 (프로그램만 나눠 쓰고, 기억은 각자 쌓습니다)
+.agents/skills/long-term-memory/data/
+.pytest_cache/
